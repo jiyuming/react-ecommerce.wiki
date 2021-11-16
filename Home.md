@@ -4,4 +4,6 @@
 ### 4. nav bar
 `import { Link } from 'react-router-dom'` add a link to the home page on the logo\
 toggle button\
-add links(home, about, products)
+add links(home, about, products)\
+add shopping cart button
+add login button
