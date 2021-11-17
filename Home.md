@@ -2,8 +2,10 @@
 2. create entry point `index.js` for `pages`. import and export all pages, only from current directory
 ### 3. Router setup in `App.js`
 ### 4. nav bar
-`import { Link } from 'react-router-dom'` add a link to the home page on the logo\
-toggle button\
-add links(home, about, products)\
-add shopping cart button
-add login button
+* `import { Link } from 'react-router-dom'` add a link to the home page on the logo\
+* toggle button: `@media (min-width: 992px) {...` set up the width of the toggle button of links
+* add links(home, about, products)\
+* only for narrow display, cart button will be displayed, use style defined in navbar
+* add shopping cart button, with a value displayed
+* add login button
+* need to add functions later to close the side once user clicks a link
