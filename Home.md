@@ -8,4 +8,8 @@
 * only for narrow display, cart button will be displayed, use style defined in navbar
 * add shopping cart button, with a value displayed
 * add login button
-* need to add functions later to close the side once user clicks a link
+* need to add functions later to close the side bar once user clicks a link
+### 5. sidebar
+* when and shere a sidebar will poen
+* in the app context level -> context -> index.js: wrap the <App> in <ProductsContext>
+* <ProductsContext>: useReducer
