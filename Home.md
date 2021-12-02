@@ -10,6 +10,8 @@
 * add login button
 * need to add functions later to close the side bar once user clicks a link
 ### 5. sidebar
+sidebar renders under Products_Context
 * when and shere a sidebar will poen
 * in the app context level -> context -> index.js: wrap the <App> in <ProductsContext>
 * <ProductsContext>: useReducer
+* create a global context if you have more components to dispaly and toggle
